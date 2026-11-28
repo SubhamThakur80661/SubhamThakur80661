@@ -21,6 +21,7 @@ FONT_SIZE = 6.2
 WIDTH = 370
 HEIGHT = int(ROWS * FONT_SIZE)  # 310
 FILL = "#c9d1d9"
+BG = "#161b22"  # dark card so the light chars read on GitHub's white page
 CURSOR = "#39d353"
 
 
@@ -43,6 +44,7 @@ def main() -> int:
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" '
         f'viewBox="0 0 {WIDTH} {HEIGHT}" font-family="\'DejaVu Sans Mono\',monospace" '
         f'font-size="{FONT_SIZE}" fill="{FILL}">',
+        f'<rect x="0" y="0" width="{WIDTH}" height="{HEIGHT}" rx="6" fill="{BG}"/>',
     ]
     row_h = FONT_SIZE
     for i in range(ROWS):
