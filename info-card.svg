@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="209" viewBox="0 0 490 209" font-family="'DejaVu Sans Mono',monospace" font-size="13">
+<style>
+.line { opacity: 0; animation: fadeSlide .45s ease both; }
+@keyframes fadeSlide { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+<rect x="0.5" y="0.5" width="489" height="208" rx="6" fill="#161b22" stroke="#30363d"/>
+<text x="18" y="29" fill="#58a6ff" font-weight="bold">subham@github</text>
+<text x="472" y="29" fill="#8b949e" text-anchor="end">~ $ neofetch</text>
+<line x1="18" y1="39" x2="472" y2="39" stroke="#30363d"/>
+<g class="line" style="animation-delay:0.15s"><text x="18" y="61" fill="#39d353" font-weight="bold">Now</text><text x="88" y="61" fill="#c9d1d9">AI Engineer @ Drytis  (Aug 2026 – Present)</text></g>
+<g class="line" style="animation-delay:0.30s"><text x="18" y="83" fill="#d2a8ff" font-weight="bold">Focus</text><text x="88" y="83" fill="#c9d1d9">Full-Stack · AI Engineering · Generative AI</text></g>
+<g class="line" style="animation-delay:0.45s"><text x="18" y="105" fill="#58a6ff" font-weight="bold">Stack</text><text x="88" y="105" fill="#c9d1d9">Python · JavaScript · React · Next.js · Node.js</text></g>
+<g class="line" style="animation-delay:0.60s"><text x="18" y="127" fill="#58a6ff" font-weight="bold">Stack</text><text x="88" y="127" fill="#c9d1d9">FastAPI · LangChain · RAG · PostgreSQL · MongoDB</text></g>
+<g class="line" style="animation-delay:0.75s"><text x="18" y="149" fill="#58a6ff" font-weight="bold">Stack</text><text x="88" y="149" fill="#c9d1d9">Docker · AWS · GCP</text></g>
+<g class="line" style="animation-delay:0.90s"><text x="18" y="171" fill="#ff7b72" font-weight="bold">Projects</text><text x="88" y="171" fill="#c9d1d9">OpCit · agent-anywhere · RankVista · ReachInbox</text></g>
+<g class="line" style="animation-delay:1.05s"><text x="18" y="193" fill="#e3b341" font-weight="bold">Testing</text><text x="88" y="193" fill="#c9d1d9">31 tickets completed @ Drytis Arete</text></g>
+</svg>
