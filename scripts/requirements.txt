@@ -1,0 +1,10 @@
+# Daily workflow needs only these two (no token, public HTML scrape).
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# Portrait-only (run locally when the photo changes, not by the workflow):
+# pillow
+# numpy
+# opencv-python-headless
+# rembg is optional: skipped for the current photo (dark night shot, face in
+# shadow — segmentation is unreliable there). CLAHE-only prep is used instead.
