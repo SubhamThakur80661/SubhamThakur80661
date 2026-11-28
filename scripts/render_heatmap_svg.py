@@ -15,7 +15,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PALETTE = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]  # levels 0-4
+PALETTE = ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]  # levels 0-4, GitHub light ramp
 CELL, GAP = 12, 3
 COLS = 53
 WIDTH = 860
@@ -24,7 +24,7 @@ PAD_TOP = 18
 GRID_W = COLS * CELL + (COLS - 1) * GAP  # 792
 GRID_H = 7 * CELL + 6 * GAP  # 102
 MUTED = "#8b949e"
-TEXT = "#c9d1d9"
+TEXT = "#24292f"  # dark footer text so it reads on GitHub's white page
 
 CSS = """<style>
 .cell { opacity: 0; animation: cellIn .5s ease both; }
