@@ -31,7 +31,7 @@ ROWS = [
     ("Stack", "#58a6ff", "FastAPI · LangChain · RAG · PostgreSQL · MongoDB"),
     ("Stack", "#58a6ff", "Docker · AWS · GCP"),
     ("Projects", "#ff7b72", "OpCit · agent-anywhere · RankVista · ReachInbox"),
-    ("Testing", "#e3b341", "31 tickets completed @ Drytis Arete"),
+    ("Drytis", "#e3b341", "10+ projects with international clients"),
 ]
 
 CSS = """<style>
